@@ -6,7 +6,7 @@ Table 1. Frequently checked source reporting
 Country | Source | Frequency | Comment
 -- | -- | -- | --
 Africa | [WHO Weekly Bulletin](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) | Weekly 
-Africa | [Africa CDC, Outbreak Brief](https://africacdc.org/) | Weekly 
+Africa | [Africa CDC_News](https://africacdc.org/news/) | Daily 
 Uganda | [Local News_Monitor](https://www.monitor.co.ug/uganda/news/national) | Daily | Event details, context
 Uganda | [MOH Twitter](https://twitter.com/MinofHealthUG) | Daily
 Uganda | [MOH Website](https://www.health.go.ug/ebola/) | Daily
