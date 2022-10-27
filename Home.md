@@ -7,6 +7,7 @@ Country | Source | Frequency | Comment
 -- | -- | -- | --
 Africa | [WHO Weekly Bulletin](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) | Weekly 
 Africa | [Africa CDC_News](https://africacdc.org/news/) | Daily 
+Global | [U.S. CDC](https://search.cdc.gov/search/?query=ebola%20uganda&dpage=1) | Weekly | [COCA](https://emergency.cdc.gov/coca/calls/2022/callinfo_101222.asp)
 Uganda | [Local News_Monitor](https://www.monitor.co.ug/uganda/news/national) | Daily | Event details, context
 Uganda | [MOH Twitter](https://twitter.com/MinofHealthUG) | Daily
 Uganda | [MOH Website](https://www.health.go.ug/ebola/) | Daily
